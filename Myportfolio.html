@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main1{
+            margin: 0;
+            position: relative;
+        }
+        .sub1{
+            width: 100vw;
+            height: 15vh;
+            background-color: black;
+            color: white;
+            position: absolute;
+            display: flex;
+            text-align: center;
+        }
+        .sub1 button{
+            background-color: transparent;
+            color: white;
+            border: 2px solid transparent;
+            padding: 8px 16px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .sub1 button.active{
+              background-color:midnightblue;   
+              border-radius: 6px;
+        }
+        #p{
+            position: absolute;
+            left: 30px;
+             background: linear-gradient(90deg, #ff6ec4, #7873f5, #4ade80);
+       -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+        }
+        #h{
+            position: absolute;
+            right: 500px;
+           top: 10px;
+           
+        }
+        
+        #a{
+             position: absolute;
+            right: 430px;
+           top: 10px;
+        }
+        #s{
+             position: absolute;
+            right: 360px;
+           top: 10px;
+        }
+         #pr{
+             position: absolute;
+            right: 270px;
+           top: 10px;
+        }
+        #r{
+             position: absolute;
+            right: 180px;
+           top: 10px;
+        }
+         #c{
+             position: absolute;
+            right: 100px;
+           top: 10px;
+        }
+        .sub2{
+            position: absolute;
+            width: 100vw;
+            height: 80vh;
+            top: 20vh;
+     
+        }
+        .sub2 img{
+             position: absolute;
+            width: 100vw;
+            height: 80vh;
+            
+        }
+        #homepage{
+            position: absolute;
+            color: white;
+            left: 30px;
+        }
+        #imgtwo{
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            top: 8vh;
+            right: 80px;
+            border-radius: 150px;
+            
+        }
+       .sub22{
+        position: absolute;
+        top: 50px;
+        left: 130px;
+        color: white;
+        background: linear-gradient(90deg, #ff6ec4, #7873f5, #4ade80);
+       -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    }
+    #skills-heading{
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 36px;
+    letter-spacing: 4px;
+
+    background: linear-gradient(90deg, #ff6ec4, #7873f5, #4ade80);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    display: none;
+}
+
+#skills-container{
+   position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 35px;
+    text-align: center;
+
+    background: linear-gradient(90deg, #ff6ec4, #7873f5, #4ade80);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.sub3{
+    position: absolute;
+    top: 100px;
+    left: 300px;
+    width: 200px;
+    padding: 10px;
+    text-align:center;
+    display: none;
+    font-size: 20px;
+    border-radius: 10px;
+   
+    color: white;
+    
+   
+}
+.sub3 form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sub3 .form-row{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sub3 label{
+    width: 80px;   /* keeps labels aligned */
+    text-align: right;
+}
+
+.sub3 input{
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.sub3 button{
+    position: absolute;
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    top: 280px;
+    left: 30px;
+
+    background: linear-gradient(90deg, #ff6ec4, #7873f5, #4ade80);
+    color: black;
+}
+ .sub4{
+            position: absolute;
+            top: 15vh;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70%;
+            display: none;
+            color: white;
+        }
+        .project-box{
+            border: 1px solid rgba(255,255,255,0.4);
+            padding: 20px;
+            margin-bottom: 5px;
+            border-radius: 12px;
+        }
+        .sub4 h2{
+            text-align: center;
+            font-size: 36px;
+            letter-spacing: 4px;
+            margin-bottom: 5px;
+            background: linear-gradient(90deg, #ff6ec4, #7873f5, #4ade80);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .sub4 a{
+            color: #4ade80;
+            text-decoration: none;
+        }
+        .sub5{
+display:none;
+position:absolute;top:20vh;left:50%;
+transform:translateX(-50%);
+}
+
+.sub5 img{
+width:250px;
+margin-top: 20px;
+border-radius:10px;
+}
+
+
+
+    </style>
+</head>
+<body>
+    <div class="main1">
+        <div class="sub1">
+            <h1 id="p">Portfolio</h1>
+            <h3 id="h"><button id="hbtn">Home</button></h3>
+            <h3 id="a"><button id="abtn">About</button></h3>
+            <h3 id="s"><button id="sbtn">Skills</button></h3>
+            <h3 id="pr"><button id="pbtn">Projects</button></h3>
+            <h3 id="r"><button id="rbtn">Resume</button></h3>
+            <h3 id="c"><button id="cbtn">Contact</button></h3>
+        </div>
+
+        <div class="sub2">
+            <img src="https://img.freepik.com/premium-photo/dark-blue-elegant-future-technology-background-5_769134-495.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+           <div class="sub22">
+            <h2 id="visible">
+                 Hi, I'm Suwetha  <br><br>
+                 A Passionate Full Stack Developer <br><br>
+                 Turning ideas into real web experiences <br><br>
+                 Always learning, always improving
+            </h2>
+           </div>
+           <h2 id="skills-heading">SKILLS</h2>
+
+           <div id="skills-container" style="display: flex;justify-content: space-between;width: 80%;margin-top: 20px;">
+           <span id="skills-left"></span>
+           <span id="skills-right"></span>
+           </div>
+
+            <img src="imagee.jpeg" alt="img" id="imgtwo">
+        </div>
+             
+        <div class="sub3" id="sub3">
+            <form>
+                <div class="form-row">
+                <label for="name">Name:</label>
+                <input type="text" placeholder="Enter your name">
+                <br><br><br>
+                </div>
+                 <div class="form-row">
+                <label for="email">Email:</label>
+                <input type="text" placeholder="Enter your email id">
+                <br><br><br>
+                </div>
+                 <div class="form-row">
+                <label for="msg">Message:</label>
+                <input type="text" placeholder="Enter your message">
+                <br><br><br>
+                </div>
+                <button>Send</button>
+            </form>
+        </div>
+           
+        <div class="sub4" id="projects">
+             <h2>PROJECTS</h2>
+
+        <div class="project-box">
+            <h3>Landing Page Website</h3>
+            <p>A responsive landing page built using HTML and CSS with clean layout and modern UI.</p>
+            <a href="https://github.com/suwethakrishnasamy/landing-page" target="_blank">
+                🔗 View on GitHub
+            </a>
+        </div>
+
+        <div class="project-box">
+            <h3>Calculator</h3>
+            <p>A simple calculator built using HTML, CSS and JavaScript to perform basic operations.</p>
+            <a href="https://github.com/suwethakrishnasamy/calculator" target="_blank">
+                🔗 View on GitHub
+            </a>
+        </div>
+        </div>
+
+        <div class="sub5" id="res">
+            <img src="res.jpeg" alt="">
+        </div>
+
+      
+    </div>
+    <script>
+        function setactivebtn(activeid){
+            const button=document.querySelectorAll(".sub1 button");
+            button.forEach(btn=> btn.classList.remove("active"));
+            document.getElementById(activeid).classList.add("active");
+        }
+        document.getElementById("hbtn").onclick=function()
+        {
+            setactivebtn("hbtn");
+        }
+        document.getElementById("abtn").onclick=function()
+        {
+            setactivebtn("abtn");
+        }
+        document.getElementById("sbtn").onclick=function()
+        {
+            setactivebtn("sbtn");
+        }
+        document.getElementById("cbtn").onclick=function()
+        {
+            setactivebtn("cbtn");
+        }
+
+
+         const abouttext= "🤞Build meaningful websites \n\n" + 
+            "Turning ideas into reality✨ \n\n" +
+             "Learn, grow, and improve\n\n" +
+             "Create with passion🎉";
+        document.getElementById('a').onclick=function()
+        {
+            const element=document.getElementById('visible')
+            element.innerHTML="";
+         let i=0;
+         function typeEffect()
+         {
+            if(i<abouttext.length)
+         {
+            let char=abouttext.charAt(i);
+            if(char==="\n"){
+                 element.innerHTML+="<br>"
+            }else{
+                 element.innerHTML+=char;
+            }
+           
+            i++;
+            setTimeout(typeEffect,30);
+         }
+         }
+         typeEffect();
+        };
+
+         const abouttext2="HTML\n"+"CSS\n"+"JavaScript Basics\n"+" Git & GitHub\n"+
+            "Problem Solving\n"+"Continuous Learning\n"+"Bootstrap\n"+"Data Analytics";
+        document.getElementById('s').onclick=function()
+        {
+            document.getElementById('skills-heading').style.display = "block";
+
+            document.getElementById('visible').style.display="none";
+           document.getElementById('imgtwo').style.display="none";
+
+           const left=document.getElementById('skills-left');
+           const right=document.getElementById('skills-right');
+
+           left.innerHTML="";
+           right.innerHTML="";
+
+           const skillsleft=[ "HTML", "CSS", "JavaScript Basics", "Git & GitHub"];
+        const skillsright=["Problem Solving", "Continuous Learning", "Bootstrap", "Data Analytics"];
+
+        let i=0,j=0;
+        function typeleft(){
+            if(i<skillsleft.length)
+        {
+            left.innerHTML+=skillsleft[i]+"<br><br>"
+            i++;
+            setTimeout(typeleft,300);
+        }else{
+            typeright();
+        }
+        }
+        function typeright(){
+            if(j<skillsright.length)
+        {
+            right.innerHTML+=skillsright[j]+"<br><br>"
+            j++;
+            setTimeout(typeright,300);
+        }
+        }
+        typeleft();
+    };
+
+    document.getElementById('c').onclick=function()
+    {
+          document.getElementById('visible').style.display="none";
+          document.getElementById('imgtwo').style.display="none";
+          document.getElementById('skills-container').style.display = "none";
+           document.getElementById('skills-heading').style.display = "none";
+          document.getElementById('sub3').style.display = "block";
+            document.getElementById('projects').style.display="none";
+             document.getElementById('res').style.display="none";
+           
+    }
+    document.getElementById('pbtn').onclick=function()
+    {
+        setactivebtn('pbtn');
+        document.getElementById('visible').style.display="none";
+          document.getElementById('imgtwo').style.display="none";
+          document.getElementById('skills-container').style.display = "none";
+           document.getElementById('skills-heading').style.display = "none";
+          document.getElementById('sub3').style.display = "none";
+          document.getElementById('projects').style.display="block";
+
+    }
+   document.getElementById('rbtn').onclick = function()
+{
+    setactivebtn('rbtn');
+
+    document.getElementById('visible').style.display="none";
+    document.getElementById('imgtwo').style.display="none";
+    document.getElementById('skills-container').style.display = "none";
+    document.getElementById('skills-heading').style.display = "none";
+    document.getElementById('sub3').style.display = "none";
+    document.getElementById('projects').style.display="none";
+
+    document.getElementById('res').style.display="block";
+}
+
+    </script>
+    
+    
+         <footer class="bg-dark text-white pt-4 pb-4 mt-5">
+  <div class="container text-center">
+    <p>&copy; All rights reserved.</p>
+    
+    <button type="button" class="btn btn-primary">Privacy Policy</button>
+     <button type="button" class="btn btn-primary">Terms & Condition</button>
+    </footer>
+</body>
+</html>
